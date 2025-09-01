@@ -1,9 +1,11 @@
 import logo from './logo.svg';
 import './App.css';
+import Navbar from './Navbar';   // ✅ new import
 
 function App() {
   return (
     <div className="App">
+      <Navbar />   {/* ✅ added Navbar */}
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
